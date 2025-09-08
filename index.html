@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-5px);
+        }
+        .fade-in {
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .skill-bar {
+            width: 0;
+            height: 8px;
+            background-color: #667eea;
+            animation: fill 2s ease-out forwards;
+        }
+        @keyframes fill {
+            to { width: var(--percentage); }
+        }
+        .img-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .img-container img {
+            border-radius: 50%;
+            border: 4px solid #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="fade-in">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-800">Portofolio Saya</h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#home" class="text-gray-600 hover:text-blue-600 transition-all">Beranda</a></li>
+                    <li><a href="#about" class="text-gray-600 hover:text-blue-600 transition-all">Tentang</a></li>
+                    <li><a href="#skills" class="text-gray-600 hover:text-blue-600 transition-all">Keahlian</a></li>
+                    <li><a href="#projects" class="text-gray-600 hover:text-blue-600 transition-all">Proyek</a></li>
+                    <li><a href="#contact" class="text-gray-600 hover:text-blue-600 transition-all">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <div class="img-container mb-8">
+                <img src="aul.jpg" alt="Portrait profesional seorang individu muda dengan senyum ramah, latar belakang netral dan pencahayaan alami, menunjukkan kegembiraan dan kepercayaan diri dalam pengaturan modern" class="w-48 h-48">
+            </div>
+            <h1 class="text-5xl font-bold mb-4">AULIA TRI SUCI MEILANI</h1>
+            <p class="text-xl mb-8">"Wani Babad, Teu Wani Lumpat"</p>
+            <a href="#about" class="bg-blue-600 hover:bg-blue-700 text-white py-3 px-6 rounded-lg transition-all hover-lift">Pelajari Lebih Lanjut</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Tentang Saya</h2>
+            <div class="flex flex-wrap items-center">
+                <div class="w-full md:w-1/2 mb-8 md:mb-0">
+                    <img src="ayang.jpg" alt="Ilustrasi kerja seorang ahli teknologi di depan komputer dengan kode di layar dan benda-benda seperti buku dan kopi, menunjukkan lingkungan produktif dan kreatif" class="w-full rounded-lg shadow-lg">
+                </div>
+                <div class="w-full md:w-1/2 md:pl-8">
+                    <p class="text-lg text-gray-600 leading-relaxed mb-6">
+                        Halo, saya adalah Aulia Tri Suci Meilani. Saya seorang mahasiswa Prodi PGSD, dengan hobi olahraga,traveling,food street. 
+                        Saya suka belajar hal baru dan menghadapi tantangan. Dalam waktu luang, saya menikmati hari hari dengan penuh cinta dan kesenangan.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Website ini adalah cara untuk berbagi perjalanan dan pencapaian saya.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Keahlian Saya</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md hover-lift">
+                    <h3 class="text-2xl font-semibold mb-4">Psikolog</h3>
+                    <div class="skill-bar" style="--percentage: 85%;"></div>
+                    <p class="mt-2 text-gray-600">Pengalaman dalam menangani anak bermasalah.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover-lift">
+                    <h3 class="text-2xl font-semibold mb-4">Observasi ke Sekolah Dasar</h3>
+                    <div class="skill-bar" style="--percentage: 90%;"></div>
+                    <p class="mt-2 text-gray-600">Belajar mengenali situasi nyata kelas, gaya mengajar guru, serta interaksi dengan siswa.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover-lift">
+                    <h3 class="text-2xl font-semibold mb-4">Belajar Dasar-dasar Kependidikan.</h3>
+                    <div class="skill-bar" style="--percentage: 75%;"></div>
+                    <p class="mt-2 text-gray-600">Memahami filsafat pendidikan, psikologi anak, kurikulum SD, dan strategi pembelajaran.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Proyek Saya</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover-lift">
+                    <img src="bullying.jpeg" alt="Screenshoot aplikasi web dengan antarmuka pengguna intuitif dan ikon sosial media, menampilkan desain modern dengan warna biru dan putih" class="w-full mb-4 rounded">
+                    <h3 class="text-2xl font-semibold mb-2">Edukasi Bullying</h3>
+                    <p class="text-gray-600">Pencegahan Bullying pada Anak Sekolah Dasar.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover-lift">
+                    <img src="literasi.jpeg" alt="Dasbor analitik data dengan grafik batang dan diagram lingkaran, menunjukkan metrik pengguna dalam palet warna hijau dan biru" class="w-full mb-4 rounded">
+                    <h3 class="text-2xl font-semibold mb-2">Gerakan Literasi Sekolah 2</h3>
+                    <p class="text-gray-600">Menumbuhkan minat baca dan budaya literasi sejak dini.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover-lift">
+                    <img src="mekah.jpeg" alt="Mockup ponsel cerdas dengan aplikasa mobile, menampilkan menu navigasi dan fitur interaktif dalam desain minimalis" class="w-full mb-4 rounded">
+                    <h3 class="text-2xl font-semibold mb-2">Edukasi Ibadah Umroh</h3>
+                    <p class="text-gray-600">Melatih siswa mengenal tahapan ibadah Umroh dengan menyenangkan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+   <section id="contact" class="py-16 bg-gray-50">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="text-4xl font-bold mb-12 text-gray-800">Hubungi Saya</h2>
+    <p class="text-lg text-gray-600 mb-8">
+      Email: auliatrisucim@gmail.com |
+      <a href="https://instagram.com/aultrscmln" target="_blank" class="inline-flex items-center text-pink-600 hover:text-pink-800">
+        <i class="fab fa-instagram mr-2"></i> @aultrscmln 
+      </a>
+    </p>
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Aulia Tri Suci Meilani. Semua hak cipta dilindungi undang-undang.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Trigger skill bar animations on scroll
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const bars = entry.target.querySelectorAll('.skill-bar');
+                    bars.forEach(bar => {
+                        bar.style.animationPlayState = 'running';
+                    });
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.skill-bar').forEach(bar => {
+            bar.style.animationPlayState = 'paused';
+            observer.observe(bar.parentElement);
+        });
+    </script>
+</body>
+</html>
+</content>
+</create_file>
